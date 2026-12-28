@@ -232,5 +232,13 @@ AI & Full Stack Developer
 ---
 
 <p align="center">
+  <a href="https://expense-tracker-p8bs.vercel.app/">
+    <strong>🚀 View Live Application</strong>
+  </a>
+</p>
+
+---
+
+<p align="center">
   Built with React, TypeScript and a focus on better financial tracking.
 </p>
